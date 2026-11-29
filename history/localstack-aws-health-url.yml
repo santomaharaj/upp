@@ -1,7 +1,7 @@
 url: $LOCALSTACK_AWS_HEALTH_URL
 status: down
 code: 403
-responseTime: 50
-lastUpdated: 2026-11-28T04:42:01.642Z
+responseTime: 47
+lastUpdated: 2026-11-29T03:39:34.565Z
 startTime: 2022-09-11T07:32:44.000Z
 generator: Upptime <https://github.com/upptime/upptime>

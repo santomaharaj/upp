@@ -1,7 +1,7 @@
 url: $KUBECOST_URL
 status: down
-code: 502
-responseTime: 710
-lastUpdated: 2026-11-30T04:04:41.097Z
+code: 403
+responseTime: 41
+lastUpdated: 2026-12-01T11:39:59.384Z
 startTime: 2022-09-11T07:32:39.000Z
 generator: Upptime <https://github.com/upptime/upptime>

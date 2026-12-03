@@ -1,7 +1,7 @@
 url: $SPRINGBOOT_AUTH_HEALTH_CHECK_URL
 status: down
 code: 403
-responseTime: 57
-lastUpdated: 2026-12-02T18:08:33.196Z
+responseTime: 64
+lastUpdated: 2026-12-03T22:06:05.118Z
 startTime: 2022-09-11T07:32:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>

@@ -1,7 +1,7 @@
 url: $PROMETHEUS_URL
 status: up
 code: 200
-responseTime: 1195
-lastUpdated: 2026-12-02T18:09:15.524Z
+responseTime: 1844
+lastUpdated: 2026-12-03T22:06:47.753Z
 startTime: 2023-01-05T11:45:31.000Z
 generator: Upptime <https://github.com/upptime/upptime>

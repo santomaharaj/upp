@@ -1,7 +1,7 @@
 url: $JAEGER_URL
 status: down
 code: 502
-responseTime: 558
-lastUpdated: 2026-12-09T07:34:52.358Z
+responseTime: 238
+lastUpdated: 2026-12-10T11:11:06.767Z
 startTime: 2022-09-11T07:32:25.000Z
 generator: Upptime <https://github.com/upptime/upptime>

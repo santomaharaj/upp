@@ -1,7 +1,7 @@
 url: $KUBERNETES_DASHBOARD_URL
 status: down
 code: 502
-responseTime: 30295
-lastUpdated: 2026-12-16T10:11:08.994Z
+responseTime: 30305
+lastUpdated: 2026-12-17T03:10:35.769Z
 startTime: 2022-09-11T07:32:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>

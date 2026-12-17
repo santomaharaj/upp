@@ -1,7 +1,7 @@
 url: $KIALI_URL
 status: down
 code: 502
-responseTime: 295
-lastUpdated: 2026-12-16T10:13:11.106Z
+responseTime: 291
+lastUpdated: 2026-12-17T03:12:43.096Z
 startTime: 2023-01-05T11:45:30.000Z
 generator: Upptime <https://github.com/upptime/upptime>

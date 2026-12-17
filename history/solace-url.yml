@@ -1,7 +1,7 @@
 url: $SOLACE_URL
 status: down
 code: 502
-responseTime: 692
-lastUpdated: 2026-12-16T10:12:57.687Z
+responseTime: 264
+lastUpdated: 2026-12-17T03:12:29.174Z
 startTime: 2023-01-05T11:45:28.000Z
 generator: Upptime <https://github.com/upptime/upptime>

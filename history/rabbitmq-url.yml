@@ -1,7 +1,7 @@
 url: $RABBITMQ_URL
 status: down
 code: 502
-responseTime: 735
-lastUpdated: 2026-12-18T02:04:46.206Z
+responseTime: 694
+lastUpdated: 2026-12-19T02:01:38.464Z
 startTime: 2022-09-11T07:32:47.000Z
 generator: Upptime <https://github.com/upptime/upptime>

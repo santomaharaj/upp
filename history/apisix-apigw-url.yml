@@ -1,7 +1,7 @@
 url: $APISIX_APIGW_URL
 status: down
 code: 404
-responseTime: 721
-lastUpdated: 2026-12-18T02:00:42.435Z
+responseTime: 694
+lastUpdated: 2026-12-19T01:57:43.877Z
 startTime: 2022-09-11T07:32:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>

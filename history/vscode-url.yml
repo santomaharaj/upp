@@ -1,7 +1,7 @@
 url: $VSCODE_URL
-status: up
-code: 200
-responseTime: 739
-lastUpdated: 2026-12-22T03:49:39.662Z
+status: down
+code: 403
+responseTime: 41
+lastUpdated: 2026-12-22T16:04:16.823Z
 startTime: 2022-09-11T07:32:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>

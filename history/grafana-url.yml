@@ -1,7 +1,7 @@
 url: $GRAFANA_URL
-status: up
-code: 200
-responseTime: 1972
-lastUpdated: 2026-12-22T03:45:17.345Z
+status: down
+code: 403
+responseTime: 50
+lastUpdated: 2026-12-22T16:00:42.378Z
 startTime: 2022-09-11T07:32:23.000Z
 generator: Upptime <https://github.com/upptime/upptime>

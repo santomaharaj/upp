@@ -1,7 +1,7 @@
 url: $SPRINGBOOT_AUTH_OPENAPI_URL
 status: down
 code: 403
-responseTime: 36
-lastUpdated: 2026-12-23T03:16:56.336Z
+responseTime: 35
+lastUpdated: 2026-12-24T03:09:14.350Z
 startTime: 2022-09-11T07:32:53.000Z
 generator: Upptime <https://github.com/upptime/upptime>

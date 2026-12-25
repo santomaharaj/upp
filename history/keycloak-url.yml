@@ -1,7 +1,7 @@
 url: $KEYCLOAK_URL
-status: down
-code: 403
-responseTime: 47
-lastUpdated: 2026-12-24T15:01:13.761Z
+status: up
+code: 200
+responseTime: 1772
+lastUpdated: 2026-12-25T00:45:39.590Z
 startTime: 2022-09-11T07:32:35.000Z
 generator: Upptime <https://github.com/upptime/upptime>

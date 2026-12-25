@@ -1,7 +1,7 @@
 url: $SWAGGERUI_URL
-status: up
-code: 200
-responseTime: 877
-lastUpdated: 2026-12-25T03:01:56.926Z
+status: down
+code: 403
+responseTime: 35
+lastUpdated: 2026-12-25T07:09:08.502Z
 startTime: 2022-09-11T07:32:54.000Z
 generator: Upptime <https://github.com/upptime/upptime>

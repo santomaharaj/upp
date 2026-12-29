@@ -1,7 +1,7 @@
 url: $KONGA_KONG_GUI_URL
-status: up
-code: 200
-responseTime: 1021
-lastUpdated: 2026-12-29T03:46:43.450Z
+status: down
+code: 403
+responseTime: 40
+lastUpdated: 2026-12-29T04:38:04.770Z
 startTime: 2022-09-11T07:32:36.000Z
 generator: Upptime <https://github.com/upptime/upptime>
